@@ -1,0 +1,61 @@
+{
+  "telemetry": {
+    "topic": "classroom/esp32_01/telemetry",
+    "payload": {
+      "deviceId": "esp32_01",
+      "temperature": 23.5,
+      "humidity": 65.2,
+      "pressure": 1013.25,
+      "battery": 87,
+      "timestamp": 1704634800000
+    }
+  },
+  "events": {
+    "topic": "classroom/esp32_01/events",
+    "payload": {
+      "deviceId": "esp32_01",
+      "event": "sensor_error",
+      "severity": "warning",
+      "message": "Temperature sensor calibration needed",
+      "timestamp": 1704634800000
+    }
+  },
+  "cmd": {
+    "topic": "classroom/esp32_01/cmd",
+    "payload": {
+      "command": "reset",
+      "params": {
+        "type": "soft"
+      },
+      "timestamp": 1704634800000
+    }
+  },
+  "status": {
+    "topic": "classroom/esp32_01/status",
+    "payload": {
+      "deviceId": "esp32_01",
+      "status": "online",
+      "uptime": 3600,
+      "lastSeen": 1704634800000
+    }
+  },
+  "flipper": {
+    "button": {
+      "topic": "flipper/device01/button1",
+      "payload": {
+        "deviceId": "device01",
+        "button": "button1",
+        "action": "pressed",
+        "timestamp": 1704634800000
+      }
+    },
+    "value": {
+      "topic": "flipper/device01/value",
+      "payload": {
+        "deviceId": "device01",
+        "score": 1500,
+        "timestamp": 1704634800000
+      }
+    }
+  }
+}
